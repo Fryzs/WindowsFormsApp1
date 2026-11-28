@@ -15,6 +15,7 @@ namespace WindowsFormsApp1
         public Country()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
         }
 
         private void країнаBindingNavigatorSaveItem_Click(object sender, EventArgs e)

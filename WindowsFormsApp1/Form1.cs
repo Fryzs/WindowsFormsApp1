@@ -15,6 +15,7 @@ namespace WindowsFormsApp1
         public Brand()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
         }
 
         private void брендBindingNavigatorSaveItem_Click(object sender, EventArgs e)

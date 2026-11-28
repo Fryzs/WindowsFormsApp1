@@ -15,6 +15,7 @@ namespace WindowsFormsApp1
         public Main()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
         }
 
         /// <summary>Відкриває форму таблиці модально і звільняє її після закриття.</summary>

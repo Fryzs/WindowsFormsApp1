@@ -15,6 +15,7 @@ namespace WindowsFormsApp1
         public Upper_material()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
         }
 
         private void матеріал_верхаBindingNavigatorSaveItem_Click(object sender, EventArgs e)

@@ -15,6 +15,7 @@ namespace WindowsFormsApp1
         public Shoe_catalog()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
         }
 
         private void каталог_взуттяBindingNavigatorSaveItem_Click(object sender, EventArgs e)

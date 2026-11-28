@@ -15,6 +15,7 @@ namespace WindowsFormsApp1
         public Target_audience()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
         }
 
         private void цільова_аудиторіяBindingNavigatorSaveItem_Click(object sender, EventArgs e)
