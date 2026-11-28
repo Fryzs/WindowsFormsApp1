@@ -20,16 +20,16 @@ namespace WindowsFormsApp1
         private void каталог_взуттяBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
             this.Validate();
-            this.каталог_взуттяBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.каталог_взуттяDataSet);
-
+            DbActions.TryRun(this, "Не вдалося зберегти зміни", () =>
+            {
+                this.каталог_взуттяBindingSource.EndEdit();
+                this.tableAdapterManager.UpdateAll(this.каталог_взуттяDataSet);
+            });
         }
 
         private void Form6_Load(object sender, EventArgs e)
         {
-            // TODO: данная строка кода позволяет загрузить данные в таблицу "каталог_взуттяDataSet.Каталог_взуття". При необходимости она может быть перемещена или удалена.
-            this.каталог_взуттяTableAdapter.Fill(this.каталог_взуттяDataSet.Каталог_взуття);
-
+            DbActions.TryRun(this, "Не вдалося завантажити дані", () => this.каталог_взуттяTableAdapter.Fill(this.каталог_взуттяDataSet.Каталог_взуття));
         }
     }
 }

@@ -1,6 +1,6 @@
 ﻿namespace WindowsFormsApp1
 {
-    partial class Сountry
+    partial class Country
     {
         /// <summary>
         /// Required designer variable.
@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Сountry));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Country));
             this.каталог_взуттяDataSet = new WindowsFormsApp1.Каталог_взуттяDataSet();
             this.країнаBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.країнаTableAdapter = new WindowsFormsApp1.Каталог_взуттяDataSetTableAdapters.КраїнаTableAdapter();
@@ -235,14 +235,14 @@
             this.dataGridViewTextBoxColumn2.HeaderText = "Назва";
             this.dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
             // 
-            // Сountry
+            // Country
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.країнаDataGridView);
             this.Controls.Add(this.країнаBindingNavigator);
-            this.Name = "Сountry";
+            this.Name = "Country";
             this.Text = "Країна";
             this.Load += new System.EventHandler(this.Form2_Load);
             ((System.ComponentModel.ISupportInitialize)(this.каталог_взуттяDataSet)).EndInit();

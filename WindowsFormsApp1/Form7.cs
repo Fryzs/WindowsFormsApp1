@@ -17,45 +17,43 @@ namespace WindowsFormsApp1
             InitializeComponent();
         }
 
+        /// <summary>Відкриває форму таблиці модально і звільняє її після закриття.</summary>
+        private void OpenTable<T>() where T : Form, new()
+        {
+            using (var form = new T())
+            {
+                form.ShowDialog(this);
+            }
+        }
+
         private void button1_Click(object sender, EventArgs e)
         {
-            Brand brand = new Brand();
-            brand.ShowDialog();
+            OpenTable<Brand>();
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            Сountry сountry = new Сountry();
-            сountry.ShowDialog();
+            OpenTable<Country>();
         }
 
         private void Upper_materialButton_Click(object sender, EventArgs e)
         {
-            Upper_material upper_Material = new Upper_material();   
-            upper_Material.ShowDialog();
+            OpenTable<Upper_material>();
         }
 
         private void Sole_materialButton_Click(object sender, EventArgs e)
         {
-            Sole_material sole_Material = new Sole_material();
-            sole_Material.ShowDialog();
+            OpenTable<Sole_material>();
         }
 
         private void Target_audienceButton_Click(object sender, EventArgs e)
         {
-            Target_audience target_Audience = new Target_audience();    
-            target_Audience.ShowDialog();
+            OpenTable<Target_audience>();
         }
 
         private void Shoe_catalogButton_Click(object sender, EventArgs e)
         {
-            Shoe_catalog shoe_Catalog  = new Shoe_catalog();
-            shoe_Catalog.ShowDialog();
-        }
-
-        private void Main_Load(object sender, EventArgs e)
-        {
-
+            OpenTable<Shoe_catalog>();
         }
     }
 }

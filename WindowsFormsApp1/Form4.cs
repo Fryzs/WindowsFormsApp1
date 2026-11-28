@@ -20,16 +20,16 @@ namespace WindowsFormsApp1
         private void матеріал_підошвиBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
             this.Validate();
-            this.матеріал_підошвиBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.каталог_взуттяDataSet);
-
+            DbActions.TryRun(this, "Не вдалося зберегти зміни", () =>
+            {
+                this.матеріал_підошвиBindingSource.EndEdit();
+                this.tableAdapterManager.UpdateAll(this.каталог_взуттяDataSet);
+            });
         }
 
         private void Form4_Load(object sender, EventArgs e)
         {
-            // TODO: данная строка кода позволяет загрузить данные в таблицу "каталог_взуттяDataSet.Матеріал_підошви". При необходимости она может быть перемещена или удалена.
-            this.матеріал_підошвиTableAdapter.Fill(this.каталог_взуттяDataSet.Матеріал_підошви);
-
+            DbActions.TryRun(this, "Не вдалося завантажити дані", () => this.матеріал_підошвиTableAdapter.Fill(this.каталог_взуттяDataSet.Матеріал_підошви));
         }
     }
 }

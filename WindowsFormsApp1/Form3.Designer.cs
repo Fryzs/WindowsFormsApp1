@@ -221,7 +221,6 @@
             this.матеріал_верхаDataGridView.Name = "матеріал_верхаDataGridView";
             this.матеріал_верхаDataGridView.Size = new System.Drawing.Size(800, 425);
             this.матеріал_верхаDataGridView.TabIndex = 1;
-            this.матеріал_верхаDataGridView.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.матеріал_верхаDataGridView_CellContentClick);
             // 
             // dataGridViewTextBoxColumn1
             // 

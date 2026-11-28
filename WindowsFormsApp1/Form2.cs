@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace WindowsFormsApp1
 {
-    public partial class Сountry : Form
+    public partial class Country : Form
     {
-        public Сountry()
+        public Country()
         {
             InitializeComponent();
         }
@@ -20,16 +20,16 @@ namespace WindowsFormsApp1
         private void країнаBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
             this.Validate();
-            this.країнаBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.каталог_взуттяDataSet);
-
+            DbActions.TryRun(this, "Не вдалося зберегти зміни", () =>
+            {
+                this.країнаBindingSource.EndEdit();
+                this.tableAdapterManager.UpdateAll(this.каталог_взуттяDataSet);
+            });
         }
 
         private void Form2_Load(object sender, EventArgs e)
         {
-            // TODO: данная строка кода позволяет загрузить данные в таблицу "каталог_взуттяDataSet.Країна". При необходимости она может быть перемещена или удалена.
-            this.країнаTableAdapter.Fill(this.каталог_взуттяDataSet.Країна);
-
+            DbActions.TryRun(this, "Не вдалося завантажити дані", () => this.країнаTableAdapter.Fill(this.каталог_взуттяDataSet.Країна));
         }
     }
 }

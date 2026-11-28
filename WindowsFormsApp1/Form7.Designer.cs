@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             this.BrandButton = new System.Windows.Forms.Button();
-            this.СountryButton = new System.Windows.Forms.Button();
+            this.CountryButton = new System.Windows.Forms.Button();
             this.Upper_materialButton = new System.Windows.Forms.Button();
             this.Sole_materialButton = new System.Windows.Forms.Button();
             this.Target_audienceButton = new System.Windows.Forms.Button();
@@ -46,15 +46,15 @@
             this.BrandButton.UseVisualStyleBackColor = true;
             this.BrandButton.Click += new System.EventHandler(this.button1_Click);
             // 
-            // СountryButton
+            // CountryButton
             // 
-            this.СountryButton.Location = new System.Drawing.Point(159, 319);
-            this.СountryButton.Name = "СountryButton";
-            this.СountryButton.Size = new System.Drawing.Size(75, 23);
-            this.СountryButton.TabIndex = 1;
-            this.СountryButton.Text = "Країна";
-            this.СountryButton.UseVisualStyleBackColor = true;
-            this.СountryButton.Click += new System.EventHandler(this.button2_Click);
+            this.CountryButton.Location = new System.Drawing.Point(159, 319);
+            this.CountryButton.Name = "CountryButton";
+            this.CountryButton.Size = new System.Drawing.Size(75, 23);
+            this.CountryButton.TabIndex = 1;
+            this.CountryButton.Text = "Країна";
+            this.CountryButton.UseVisualStyleBackColor = true;
+            this.CountryButton.Click += new System.EventHandler(this.button2_Click);
             // 
             // Upper_materialButton
             // 
@@ -105,11 +105,10 @@
             this.Controls.Add(this.Target_audienceButton);
             this.Controls.Add(this.Sole_materialButton);
             this.Controls.Add(this.Upper_materialButton);
-            this.Controls.Add(this.СountryButton);
+            this.Controls.Add(this.CountryButton);
             this.Controls.Add(this.BrandButton);
             this.Name = "Main";
             this.Text = "Головна";
-            this.Load += new System.EventHandler(this.Main_Load);
             this.ResumeLayout(false);
 
         }
@@ -117,7 +116,7 @@
         #endregion
 
         private System.Windows.Forms.Button BrandButton;
-        private System.Windows.Forms.Button СountryButton;
+        private System.Windows.Forms.Button CountryButton;
         private System.Windows.Forms.Button Upper_materialButton;
         private System.Windows.Forms.Button Sole_materialButton;
         private System.Windows.Forms.Button Target_audienceButton;
